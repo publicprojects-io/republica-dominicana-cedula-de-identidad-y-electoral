@@ -1,0 +1,31 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PublicProjects.RepublicaDominicanaCedulaDeIdentidadYElectoral", "src\PublicProjects.RepublicaDominicanaCedulaDeIdentidadYElectoral\PublicProjects.RepublicaDominicanaCedulaDeIdentidadYElectoral.csproj", "{F5B67E41-FF38-54C0-86F6-D758F89EF1E2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PublicProjects.RepublicaDominicanaCedulaDeIdentidadYElectoral.Tests", "tests\PublicProjects.RepublicaDominicanaCedulaDeIdentidadYElectoral.Tests\PublicProjects.RepublicaDominicanaCedulaDeIdentidadYElectoral.Tests.csproj", "{F4D37423-9528-548D-A48D-E9991459D3A9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F5B67E41-FF38-54C0-86F6-D758F89EF1E2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F5B67E41-FF38-54C0-86F6-D758F89EF1E2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F5B67E41-FF38-54C0-86F6-D758F89EF1E2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F5B67E41-FF38-54C0-86F6-D758F89EF1E2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F4D37423-9528-548D-A48D-E9991459D3A9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F4D37423-9528-548D-A48D-E9991459D3A9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F4D37423-9528-548D-A48D-E9991459D3A9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F4D37423-9528-548D-A48D-E9991459D3A9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {EFC1AF61-0082-5EBD-9537-738817B07607}
+	EndGlobalSection
+EndGlobal
