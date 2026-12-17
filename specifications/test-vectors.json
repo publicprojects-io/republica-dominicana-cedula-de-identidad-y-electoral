@@ -1,7 +1,7 @@
 {
   "identifier": "republica-dominicana-cedula-de-identidad-y-electoral",
   "crate": "republica-dominicana-cedula-de-identidad-y-electoral",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "kinds": {
     "Characters": "characters that cannot appear in this identifier",
     "Length": "the wrong number of characters",

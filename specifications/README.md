@@ -1,7 +1,7 @@
 ---
 title: "republica-dominicana-cedula-de-identidad-y-electoral-with-specifications"
 identifier: republica-dominicana-cedula-de-identidad-y-electoral
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

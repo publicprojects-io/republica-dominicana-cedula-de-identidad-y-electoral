@@ -1,7 +1,7 @@
 ---
 title: "Specification: Identity and Electoral Card (Dominican Republic)"
 identifier: republica-dominicana-cedula-de-identidad-y-electoral
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | Identity and Electoral Card — Cédula de Identidad y Electoral |
 | Country | Dominican Republic (República Dominicana), ISO 3166 code `DO` |
 | Slug | `republica-dominicana-cedula-de-identidad-y-electoral` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`republica-dominicana-cedula-de-identidad-y-electoral`](https://github.com/publicprojects-io/republica-dominicana-cedula-de-identidad-y-electoral/tree/main/implementations/rust) (Rust) |
 

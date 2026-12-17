@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "publicprojects-republica-dominicana-cedula-de-identidad-y-electoral"
-version = "0.1.0"
+version = "0.1.1"
 description = "Validate the Identity and Electoral Card of Dominican Republic: format, embedded date and check digit where published."
 readme = "README.md"
 requires-python = ">=3.10"

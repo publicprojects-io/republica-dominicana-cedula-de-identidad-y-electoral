@@ -1,7 +1,7 @@
 defmodule PublicProjects.RepublicaDominicanaCedulaDeIdentidadYElectoral.MixProject do
   use Mix.Project
 
-  @version "0.1.0"
+  @version "0.1.1"
   @source_url "https://github.com/publicprojects-io/republica-dominicana-cedula-de-identidad-y-electoral"
   @package_url "https://github.com/publicprojects-io/republica-dominicana-cedula-de-identidad-y-electoral/tree/main/implementations/elixir"
 

@@ -33,7 +33,7 @@ whether it was issued, and to whom.
 Add the package to your `build.zig.zon` under the name `republica_dominicana_cedula_de_identidad_y_electoral`:
 
 ```sh
-zig fetch --save=republica_dominicana_cedula_de_identidad_y_electoral https://github.com/publicprojects-io/republica-dominicana-cedula-de-identidad-y-electoral/releases/download/implementations/zig/v0.1.0/republica-dominicana-cedula-de-identidad-y-electoral-with-zig-0.1.0.tar.gz
+zig fetch --save=republica_dominicana_cedula_de_identidad_y_electoral https://github.com/publicprojects-io/republica-dominicana-cedula-de-identidad-y-electoral/releases/download/implementations/zig/v0.1.1/republica-dominicana-cedula-de-identidad-y-electoral-with-zig-0.1.1.tar.gz
 ```
 
 Then import its module in `build.zig`:

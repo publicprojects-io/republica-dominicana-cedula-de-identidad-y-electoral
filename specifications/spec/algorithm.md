@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: Identity and Electoral Card (Dominican Republic)"
 identifier: republica-dominicana-cedula-de-identidad-y-electoral
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -157,5 +157,5 @@ function luhn_valid(digits):
 
 ## Source
 
-The reference implementation is section `republica-dominicana-cedula-de-identidad-y-electoral` of `generator/defs/republica-dominicana-cedula-de-identidad-y-electoral/defs/rust.rs` in the Rust
+The reference implementation is section `republica-dominicana-cedula-de-identidad-y-electoral` of `republica-dominicana-cedula-de-identidad-y-electoral/defs/rust.rs` in the Rust
 generator, emitted as the crate [`republica-dominicana-cedula-de-identidad-y-electoral`](https://github.com/publicprojects-io/republica-dominicana-cedula-de-identidad-y-electoral/tree/main/implementations/rust).
