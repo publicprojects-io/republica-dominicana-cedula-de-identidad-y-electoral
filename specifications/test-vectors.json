@@ -1,0 +1,50 @@
+{
+  "identifier": "republica-dominicana-cedula-de-identidad-y-electoral",
+  "crate": "republica-dominicana-cedula-de-identidad-y-electoral",
+  "version": "0.1.0",
+  "kinds": {
+    "Characters": "characters that cannot appear in this identifier",
+    "Length": "the wrong number of characters",
+    "Checksum": "the check digit or check letter does not match",
+    "Date": "an embedded date that is not a real calendar date",
+    "Structure": "a structural rule of the scheme is broken"
+  },
+  "vectors": [
+    {
+      "id": "TV-1",
+      "input": "001-1391820-5",
+      "expected": "Ok",
+      "compact": "00113918205"
+    },
+    {
+      "id": "TV-2",
+      "input": "001-1391820-4",
+      "expected": "Ok",
+      "compact": "00113918204"
+    },
+    {
+      "id": "TV-3",
+      "input": "0011391820",
+      "expected": "Length",
+      "compact": "0011391820"
+    },
+    {
+      "id": "TV-4",
+      "input": "§01-1391820-5",
+      "expected": "Characters",
+      "compact": "§0113918205"
+    }
+  ],
+  "compact_vectors": [
+    {
+      "id": "CV-1",
+      "input": "001-1391820-5",
+      "compact": "00113918205"
+    },
+    {
+      "id": "CV-2",
+      "input": "001-1391820-4",
+      "compact": "00113918204"
+    }
+  ]
+}

@@ -29,9 +29,9 @@ issued or belongs to a particular person.
 
 ## Specification
 
-- [Language-neutral specification](../specifications/republica-dominicana-cedula-de-identidad-y-electoral-with-specifications/spec/index.md)
-- [Algorithm (pseudocode)](../specifications/republica-dominicana-cedula-de-identidad-y-electoral-with-specifications/spec/algorithm.md)
-- [Test vectors (JSON)](../specifications/republica-dominicana-cedula-de-identidad-y-electoral-with-specifications/test-vectors.json)
+- [Language-neutral specification](specifications/spec/index.md)
+- [Algorithm (pseudocode)](specifications/spec/algorithm.md)
+- [Test vectors (JSON)](specifications/test-vectors.json)
 - [Junta Central Electoral (República Dominicana)](https://es.wikipedia.org/wiki/Junta_Central_Electoral_(Rep%C3%BAblica_Dominicana))
 
 ## Implementations
@@ -41,21 +41,30 @@ crate on every input:
 
 | Language | Package | Documentation | Package spec |
 |---|---|---|---|
-| C | [`republica-dominicana-cedula-de-identidad-y-electoral-c`](republica-dominicana-cedula-de-identidad-y-electoral-c/) | [README](republica-dominicana-cedula-de-identidad-y-electoral-c/README.md) | [spec](republica-dominicana-cedula-de-identidad-y-electoral-c/spec/index.md) |
-| C++ | [`republica-dominicana-cedula-de-identidad-y-electoral-cpp`](republica-dominicana-cedula-de-identidad-y-electoral-cpp/) | [README](republica-dominicana-cedula-de-identidad-y-electoral-cpp/README.md) | [spec](republica-dominicana-cedula-de-identidad-y-electoral-cpp/spec/index.md) |
-| C# | [`republica-dominicana-cedula-de-identidad-y-electoral-csharp`](republica-dominicana-cedula-de-identidad-y-electoral-csharp/) | [README](republica-dominicana-cedula-de-identidad-y-electoral-csharp/README.md) | [spec](republica-dominicana-cedula-de-identidad-y-electoral-csharp/spec/index.md) |
-| Elixir | [`republica-dominicana-cedula-de-identidad-y-electoral-elixir`](republica-dominicana-cedula-de-identidad-y-electoral-elixir/) | [README](republica-dominicana-cedula-de-identidad-y-electoral-elixir/README.md) | [spec](republica-dominicana-cedula-de-identidad-y-electoral-elixir/spec/index.md) |
-| Go | [`republica-dominicana-cedula-de-identidad-y-electoral-go`](republica-dominicana-cedula-de-identidad-y-electoral-go/) | [README](republica-dominicana-cedula-de-identidad-y-electoral-go/README.md) | [spec](republica-dominicana-cedula-de-identidad-y-electoral-go/spec/index.md) |
-| Java | [`republica-dominicana-cedula-de-identidad-y-electoral-java`](republica-dominicana-cedula-de-identidad-y-electoral-java/) | [README](republica-dominicana-cedula-de-identidad-y-electoral-java/README.md) | [spec](republica-dominicana-cedula-de-identidad-y-electoral-java/spec/index.md) |
-| JavaScript | [`republica-dominicana-cedula-de-identidad-y-electoral-javascript`](republica-dominicana-cedula-de-identidad-y-electoral-javascript/) | [README](republica-dominicana-cedula-de-identidad-y-electoral-javascript/README.md) | [spec](republica-dominicana-cedula-de-identidad-y-electoral-javascript/spec/index.md) |
-| Kotlin | [`republica-dominicana-cedula-de-identidad-y-electoral-kotlin`](republica-dominicana-cedula-de-identidad-y-electoral-kotlin/) | [README](republica-dominicana-cedula-de-identidad-y-electoral-kotlin/README.md) | [spec](republica-dominicana-cedula-de-identidad-y-electoral-kotlin/spec/index.md) |
-| PHP | [`republica-dominicana-cedula-de-identidad-y-electoral-php`](republica-dominicana-cedula-de-identidad-y-electoral-php/) | [README](republica-dominicana-cedula-de-identidad-y-electoral-php/README.md) | [spec](republica-dominicana-cedula-de-identidad-y-electoral-php/spec/index.md) |
-| Python | [`republica-dominicana-cedula-de-identidad-y-electoral-python`](republica-dominicana-cedula-de-identidad-y-electoral-python/) | [README](republica-dominicana-cedula-de-identidad-y-electoral-python/README.md) | [spec](republica-dominicana-cedula-de-identidad-y-electoral-python/spec/index.md) |
-| Ruby | [`republica-dominicana-cedula-de-identidad-y-electoral-ruby`](republica-dominicana-cedula-de-identidad-y-electoral-ruby/) | [README](republica-dominicana-cedula-de-identidad-y-electoral-ruby/README.md) | [spec](republica-dominicana-cedula-de-identidad-y-electoral-ruby/spec/index.md) |
-| Rust | [`republica-dominicana-cedula-de-identidad-y-electoral-rust`](republica-dominicana-cedula-de-identidad-y-electoral-rust/) | [README](republica-dominicana-cedula-de-identidad-y-electoral-rust/README.md) | [spec](republica-dominicana-cedula-de-identidad-y-electoral-rust/spec/index.md) |
-| Swift | [`republica-dominicana-cedula-de-identidad-y-electoral-swift`](republica-dominicana-cedula-de-identidad-y-electoral-swift/) | [README](republica-dominicana-cedula-de-identidad-y-electoral-swift/README.md) | [spec](republica-dominicana-cedula-de-identidad-y-electoral-swift/spec/index.md) |
-| TypeScript | [`republica-dominicana-cedula-de-identidad-y-electoral-typescript`](republica-dominicana-cedula-de-identidad-y-electoral-typescript/) | [README](republica-dominicana-cedula-de-identidad-y-electoral-typescript/README.md) | [spec](republica-dominicana-cedula-de-identidad-y-electoral-typescript/spec/index.md) |
-| Zig | [`republica-dominicana-cedula-de-identidad-y-electoral-zig`](republica-dominicana-cedula-de-identidad-y-electoral-zig/) | [README](republica-dominicana-cedula-de-identidad-y-electoral-zig/README.md) | [spec](republica-dominicana-cedula-de-identidad-y-electoral-zig/spec/index.md) |
+| C | [`implementations/c/`](implementations/c/) | [README](implementations/c/README.md) | [spec](implementations/c/spec/index.md) |
+| C++ | [`implementations/cpp/`](implementations/cpp/) | [README](implementations/cpp/README.md) | [spec](implementations/cpp/spec/index.md) |
+| C# | [`implementations/csharp/`](implementations/csharp/) | [README](implementations/csharp/README.md) | [spec](implementations/csharp/spec/index.md) |
+| Elixir | [`implementations/elixir/`](implementations/elixir/) | [README](implementations/elixir/README.md) | [spec](implementations/elixir/spec/index.md) |
+| Go | [`implementations/go/`](implementations/go/) | [README](implementations/go/README.md) | [spec](implementations/go/spec/index.md) |
+| Java | [`implementations/java/`](implementations/java/) | [README](implementations/java/README.md) | [spec](implementations/java/spec/index.md) |
+| JavaScript | [`implementations/javascript/`](implementations/javascript/) | [README](implementations/javascript/README.md) | [spec](implementations/javascript/spec/index.md) |
+| Kotlin | [`implementations/kotlin/`](implementations/kotlin/) | [README](implementations/kotlin/README.md) | [spec](implementations/kotlin/spec/index.md) |
+| PHP | [`implementations/php/`](implementations/php/) | [README](implementations/php/README.md) | [spec](implementations/php/spec/index.md) |
+| Python | [`implementations/python/`](implementations/python/) | [README](implementations/python/README.md) | [spec](implementations/python/spec/index.md) |
+| Ruby | [`implementations/ruby/`](implementations/ruby/) | [README](implementations/ruby/README.md) | [spec](implementations/ruby/spec/index.md) |
+| Rust | [`implementations/rust/`](implementations/rust/) | [README](implementations/rust/README.md) | [spec](implementations/rust/spec/index.md) |
+| Swift | [`implementations/swift/`](implementations/swift/) | [README](implementations/swift/README.md) | [spec](implementations/swift/spec/index.md) |
+| TypeScript | [`implementations/typescript/`](implementations/typescript/) | [README](implementations/typescript/README.md) | [spec](implementations/typescript/spec/index.md) |
+| Zig | [`implementations/zig/`](implementations/zig/) | [README](implementations/zig/README.md) | [spec](implementations/zig/spec/index.md) |
+
+## Repository and ownership
+
+This is the repository [`publicprojects-io/republica-dominicana-cedula-de-identidad-y-electoral`](https://github.com/publicprojects-io/republica-dominicana-cedula-de-identidad-y-electoral),
+administered by the `publicprojects-io/republica-dominicana-cedula-de-identidad-y-electoral-maintainers` team. Its hand-written inputs are `identifier.toml` (names,
+description, references and worked vectors) and `defs/` (the validator in each language and the
+specification's algorithm fragment); everything else is generated from them by the shared
+generator in [`publicprojects-io/identifiers`](https://github.com/publicprojects-io/identifiers).
+Change the inputs, regenerate, and every package and the specification change together.
 
 ## Privacy and security
 
@@ -65,4 +74,4 @@ store, or transmit input, and their errors carry no part of the rejected value.
 
 ## License
 
-MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](../LICENSE.md).
+MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](LICENSE.md).

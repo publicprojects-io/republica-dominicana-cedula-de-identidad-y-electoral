@@ -1,0 +1,28 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "republica-dominicana-cedula-de-identidad-y-electoral"
+crate = "republica-dominicana-cedula-de-identidad-y-electoral"
+owner_team = "publicprojects-io/republica-dominicana-cedula-de-identidad-y-electoral-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+]
+
+[country]
+name = "República Dominicana"
+name_en = "Dominican Republic"
+iso = "DO"
+
+[identifier]
+name = "Cédula de Identidad y Electoral"
+name_en = "Identity and Electoral Card"
+reference_title = "Junta Central Electoral (República Dominicana)"
+reference_url = "https://es.wikipedia.org/wiki/Junta_Central_Electoral_(Rep%C3%BAblica_Dominicana)"
+description = "Eleven digits, usually written 3-7-1 (001-1391820-5): a three-digit issuing office, a seven-digit sequence and a check digit computed with the Luhn algorithm over all eleven digits. A few early numbers fail the check and are still valid, so treat a Luhn failure as a warning, not a rejection."
+where_found = "Printed on the cédula issued by the Junta Central Electoral, and used to vote, to open a bank account and as the personal tax number."
+format = "Eleven digits, usually written 3-7-1 (001-1391820-5): a three-digit issuing office, a seven-digit sequence and a check digit computed with the Luhn algorithm over all eleven digits. A few early numbers fail the check and are still valid, so treat a Luhn failure as a warning, not a rejection."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "open"
+detail = "no validator yet (tasks.md P43-T3)"
